@@ -2,8 +2,8 @@
 Tags: login, registration, password reset, members, widget, users, profile, front-end profile, edit profile, avatar, profile picture
 Requires at least: 6.9
 Requires PHP: 8.0
-Tested up to: 7.1
-Stable tag: 4.17.0
+Tested up to: 7.2
+Stable tag: 4.18.0
 License: GPL-2.0+
 
 Extend the power of ProfilePress, a modern ecommerce, paid membership, and user profile plugin.
@@ -19,9 +19,19 @@ See the website for more info https://profilepress.com/
 
 == Changelog ==
 
+= 4.18.0 =
+* Added [Affiliates addon](https://profilepress.com/addons/affiliates/?ref=prochangelog).
+* Added Affiliate coupon support to SliceWP.
+* Improvement: Give no credit in Team Memberships for adding seats during an unpaid free trial.
+* Improvement: Disable creating social-login when WordPress registration is off.
+* Improvement: Make social-login clear provider data.
+* Fixed bug where Mailchimp excluded required merge fields in field mapping.
+* Added missing email placeholders in premium emails.
+* Fixed: Give the plan's role back when Mollie or Woo reactivates a subscription
+
 = 4.17.0 =
-* Added [Advanced Courses addon](https://profilepress.com/addons/advanced-courses/?ref=changelog).
-* Added [Team Memberships addon](https://profilepress.com/addons/team-memberships/?ref=changelog).
+* Added [Advanced Courses addon](https://profilepress.com/addons/advanced-courses/?ref=prochangelog).
+* Added [Team Memberships addon](https://profilepress.com/addons/team-memberships/?ref=prochangelog).
 * Added filter to skip invite code field requirement in signup form.
 
 = 4.16.0 =
