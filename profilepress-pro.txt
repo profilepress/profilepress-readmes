@@ -3,7 +3,7 @@ Tags: login, registration, password reset, members, widget, users, profile, fron
 Requires at least: 6.9
 Requires PHP: 8.0
 Tested up to: 7.2
-Stable tag: 4.18.0
+Stable tag: 4.19.0
 License: GPL-2.0+
 
 Extend the power of ProfilePress, a modern ecommerce, paid membership, and user profile plugin.
@@ -18,6 +18,21 @@ ProfilePress lets you create beautiful user profiles, member directories, fronte
 See the website for more info https://profilepress.com/
 
 == Changelog ==
+
+= 4.19.0 =
+* Added [Passkeys addon](https://profilepress.com/addons/passkeys/?ref=prochangelog). Members can sign in with their fingerprint, face or screen lock. Needs PHP 8.2 or later.
+* The "Sign in with a passkey" button now appears in the Tabbed Login widget, hides during the two-step verification step, and the passkey sign-in that waits for a two-factor code uses the same limits and wording as the password step.
+* Recovery codes are accepted in any letter case, with or without dashes or spaces, and stay single-use.
+* Added ppress_2fa_login_step_enabled, ppress_2fa_login_step_verified and ppress_2fa_login_step_texts hooks.
+* User Moderation is now included in every plan.
+* PayPal Payouts CSV downloads now use PayPal's Payouts Web upload format, including the comma decimal separator for EUR and BRL.
+* Referral link variables that WordPress or another plugin already uses are refused, so the link can't change which page loads.
+* Monochrome and Smiley profile photos and social icons now have alt text.
+* LearnDash, LifterLMS, Sensei, MasterStudy, BuddyPress and FluentCommunity access is no longer removed when a subscription ends if another active plan still grants it.
+* A plan downgrade keeps the previous membership's expiration date, and the first auto-renewal charge waits until that date.
+* Pausing a Razorpay subscription is refused until its first renewal, because pausing earlier would cancel it. My Account explains when pausing becomes available.
+* Removed Giropay from the PayPal add-on description. PayPal retired it in 2024.
+* Fixed bug where the email list sync tool didn't list every list or audience.
 
 = 4.18.0 =
 * Added [Affiliates addon](https://profilepress.com/addons/affiliates/?ref=prochangelog).
